@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.38.1"
   latestRelease: "v0.38.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-04T00:01:23Z
+  collectedAt: 2026-12-04T13:22:00Z
 timeline:
   created: 2020-04-07
   lastCommit: 2025-03-20
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2025-03-19
   lastPrerelease: 
 popularity:
-  star: 3245
+  star: 3246
   watcher: 74
   fork: 375
   release: 121
@@ -96,7 +96,7 @@ total:
   commit: 8394
 ---
 path: /home/runner/.x-repo/github.com/determined-ai/determined
-collectedAt: 2026-12-04T00:02:04Z
+collectedAt: 2026-12-04T13:22:39Z
 loc:
   Go:
     code: 249139
