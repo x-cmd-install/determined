@@ -48,7 +48,7 @@ x install determined
 
 ## 流行度
 
-- **Star**: 3,245 · **Fork**: 375 · **开放 issue**: 398 · **贡献者**: 95
+- **Star**: 3,246 · **Fork**: 375 · **开放 issue**: 398 · **贡献者**: 95
 
 ## 累计统计
 
@@ -98,4 +98,4 @@ determined 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T00:02:24Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T13:23:18Z._
