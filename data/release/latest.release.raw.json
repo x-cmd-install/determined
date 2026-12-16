@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11178824,
       "digest": null,
-      "download_count": 115,
+      "download_count": 116,
       "created_at": "2025-03-19T23:32:13Z",
       "updated_at": "2025-03-19T23:32:14Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-agent_0.38.1_linux_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 9792018,
       "digest": null,
-      "download_count": 21,
+      "download_count": 23,
       "created_at": "2025-03-19T23:32:13Z",
       "updated_at": "2025-03-19T23:32:14Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-agent_0.38.1_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 16985,
       "digest": null,
-      "download_count": 285,
+      "download_count": 290,
       "created_at": "2025-03-19T23:12:45Z",
       "updated_at": "2025-03-19T23:12:45Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-helm-chart_0.38.1.tgz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 870,
       "digest": null,
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2025-03-19T23:28:17Z",
       "updated_at": "2025-03-19T23:28:18Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-master_0.38.1_checksums.txt"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 113634347,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2025-03-19T23:28:14Z",
       "updated_at": "2025-03-19T23:28:17Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-master_0.38.1_darwin_arm64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 119150562,
       "digest": null,
-      "download_count": 152,
+      "download_count": 153,
       "created_at": "2025-03-19T23:28:14Z",
       "updated_at": "2025-03-19T23:28:18Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-master_0.38.1_linux_amd64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 115503604,
       "digest": null,
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2025-03-19T23:28:14Z",
       "updated_at": "2025-03-19T23:28:18Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-master_0.38.1_linux_arm64.rpm"
