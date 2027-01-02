@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11229463,
       "digest": null,
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2025-03-19T23:32:13Z",
       "updated_at": "2025-03-19T23:32:14Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-agent_0.38.1_linux_amd64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10722995,
       "digest": null,
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2025-03-19T23:32:13Z",
       "updated_at": "2025-03-19T23:32:14Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-agent_0.38.1_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10156800,
       "digest": null,
-      "download_count": 34,
+      "download_count": 36,
       "created_at": "2025-03-19T23:32:13Z",
       "updated_at": "2025-03-19T23:32:14Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-agent_0.38.1_linux_arm64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 16985,
       "digest": null,
-      "download_count": 309,
+      "download_count": 310,
       "created_at": "2025-03-19T23:12:45Z",
       "updated_at": "2025-03-19T23:12:45Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-helm-chart_0.38.1.tgz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 870,
       "digest": null,
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2025-03-19T23:28:17Z",
       "updated_at": "2025-03-19T23:28:18Z",
       "browser_download_url": "https://github.com/determined-ai/determined/releases/download/v0.38.1/determined-master_0.38.1_checksums.txt"
